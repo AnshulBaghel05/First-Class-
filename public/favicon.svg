@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#0B1F3A" />
+  <!-- Subtle unwashed vs freshly washed split -->
+  <path d="M14 0 H40 L20 64 H14 A14 14 0 0 1 0 50 V14 A14 14 0 0 1 14 0 Z" fill="#0E1116" fill-opacity="0.45" />
+  <path d="M40 0 H50 A14 14 0 0 1 64 14 V50 A14 14 0 0 1 50 64 H20 Z" fill="#1456C8" fill-opacity="0.35" />
+  <!-- Bold FC architectural monogram + Signature Clean Line slash -->
+  <path d="M13 18 H28 V24 H19 V29 H26 V35 H19 V46 H13 Z" fill="#FFFFFF" />
+  <polygon points="36,12 44,12 28,52 20,52" fill="#FFC72C" />
+  <path d="M51 24 C47 24 44 27 44 32 C44 37 47 40 51 40 C53 40 54.5 39.2 55.5 38 L58 43 C56 45 53.5 46 50.5 46 C43 46 38 40.5 38 32 C38 23.5 43 18 50.5 18 C53.5 18 56 19 58 21 L55.5 26 C54.5 24.8 53 24 51 24 Z" fill="#FFFFFF" />
+</svg>
