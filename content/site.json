@@ -1,0 +1,579 @@
+{
+  "business": {
+    "name": "First Class Pressure Washing & Services LLC",
+    "shortName": "First Class",
+    "siteUrl": "https://example.com",
+    "logoSvgPath": "",
+    "phoneDisplay": "[PLACEHOLDER: (555) 000-0000]",
+    "phoneHref": "tel:+10000000000",
+    "smsOffered": true,
+    "smsDisplay": "[PLACEHOLDER: (555) 000-0000]",
+    "smsHref": "sms:+10000000000",
+    "leadEmail": "[PLACEHOLDER: quotes@firstclasspressurewashing.com]",
+    "webhookUrl": "",
+    "city": "[PLACEHOLDER: City]",
+    "state": "[PLACEHOLDER: State]",
+    "cityRegion": "[PLACEHOLDER: city, state and surrounding areas]",
+    "streetAddress": "Service-area business, no public address",
+    "hasPublicAddress": false,
+    "hours": "[PLACEHOLDER: Mon–Sat 8:00 AM – 6:00 PM]",
+    "responseTime": "[PLACEHOLDER: same business day]",
+    "replyMethod": "[PLACEHOLDER: call or text with your quote]",
+    "schedulingWindow": "[PLACEHOLDER: within 3–5 business days]",
+    "noHomeNeededConfirmed": false,
+    "noSurpriseFeesConfirmed": false,
+    "freeEstimatesConfirmed": false,
+    "acceptedZips": [],
+    "mapImagePath": "/images/service-area-map.svg",
+    "mapEmbedUrl": "",
+    "serviceAreaAskConfirmed": true
+  },
+  "verification": {
+    "googleRating": {
+      "verified": false,
+      "rating": "[PLACEHOLDER: 5.0]",
+      "count": "[PLACEHOLDER: 0]",
+      "date": "[PLACEHOLDER: Month Year]"
+    },
+    "insured": {
+      "verified": false,
+      "label": "Fully insured",
+      "coverageDetail": "[PLACEHOLDER: coverage detail]",
+      "proofPdfUrl": ""
+    },
+    "licensed": {
+      "verified": false,
+      "requiredInState": false,
+      "licenseNumber": "[PLACEHOLDER: license number]"
+    },
+    "yearsInBusiness": {
+      "verified": false,
+      "years": "[PLACEHOLDER: X]"
+    },
+    "satisfactionGuarantee": {
+      "verified": false,
+      "wording": "[PLACEHOLDER: satisfaction guarantee wording]"
+    },
+    "methodsConfirmed": false,
+    "methodsNote": "[PLACEHOLDER: owner confirms methods and any eco-friendly detergent claims]",
+    "galleryPermissionConfirmed": false,
+    "fenceAfternoonConfirmed": false
+  },
+  "owner": {
+    "verified": false,
+    "firstName": "[PLACEHOLDER: Owner first name]",
+    "yearStarted": "[PLACEHOLDER: Year started]",
+    "hometown": "[PLACEHOLDER: Town where owner lives]",
+    "detail": "[PLACEHOLDER: One real detail about the crew or equipment]",
+    "story": "[PLACEHOLDER: Owner story with concrete facts — how the business started, why exterior cleaning, and how jobs are run.]",
+    "equipmentNote": "[PLACEHOLDER: Equipment, surface-safe pressure controls, and water-use approach.]",
+    "ownerPhoto": "/images/crew-specialist.webp",
+    "truckPhoto": "/images/truck-equipment-rig.webp"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/",
+    "facebookLabel": "[PLACEHOLDER: Facebook URL]",
+    "instagram": "",
+    "googleBusinessProfile": "",
+    "youtube": "",
+    "nextdoor": "",
+    "tiktok": "",
+    "googleReviewUrl": ""
+  },
+  "services": [
+    {
+      "slug": "driveway-and-concrete-cleaning",
+      "name": "Driveways & Concrete",
+      "pageTitle": "Driveway and Concrete Cleaning",
+      "category": "driveway",
+      "chipLabel": "Driveway",
+      "tagline": "Oil spots, tire marks, green algae. Gone.",
+      "startingPrice": "$[PLACEHOLDER]",
+      "priceFactors": "Square footage, oil or rust staining, and access to water.",
+      "methodType": "High-pressure surface cleaner",
+      "methodSummary": "Rotary surface cleaner paired with targeted pre-treatment for concrete and brick.",
+      "intro": "Concrete holds onto dark algae, leaf tannin stains, and tire marks long after the rain stops. A consumer wand leaves zebra stripes because the pressure varies inch by inch. We run commercial rotary surface cleaners to lift embedded grime evenly across driveways, walkways, and pool aprons without etching the concrete.",
+      "whatWeClean": [
+        "Concrete and aggregate driveways",
+        "Front sidewalks and entry walkways",
+        "Garage floors and aprons",
+        "Curbs, retaining walls, and brick pavers"
+      ],
+      "howWeDoIt": "We clear loose debris, pre-treat heavy organic growth and oil spots, clean the slab with a calibrated rotary surface cleaner for uniform passes, and post-rinse edges and joints. [PLACEHOLDER: owner confirms methods and any eco-friendly detergent claims].",
+      "commonProblems": [
+        "Green and black algae that turn wet concrete slick",
+        "Rust drips from patio furniture or lawn fertilizer",
+        "Motor oil, transmission drips, and hot-tire pickup marks",
+        "Chalky stripe marks left by narrow wand tips"
+      ],
+      "faqs": [
+        {
+          "q": "Will pressure washing remove old motor oil stains completely?",
+          "a": "Fresh oil lifts much better than multi-year soaked spots. Pre-treatment lightens deep stains significantly, though old concrete pores can keep a faint shadow. [PLACEHOLDER: owner confirms stain policy]."
+        },
+        {
+          "q": "Can you clean new concrete?",
+          "a": "New concrete needs time to cure before high pressure is safe. Most pours wait at least 12 months before full rotary pressure, using gentle rinsing in the meantime. [PLACEHOLDER: owner confirms]."
+        },
+        {
+          "q": "How long does a standard driveway take?",
+          "a": "Most residential two-car driveways finish in one visit depending on size and build-up. [PLACEHOLDER: typical duration]."
+        }
+      ]
+    },
+    {
+      "slug": "house-washing",
+      "name": "House Washing",
+      "pageTitle": "House Washing",
+      "category": "house",
+      "chipLabel": "House",
+      "tagline": "Soft wash for siding, so the paint stays on.",
+      "startingPrice": "$[PLACEHOLDER]",
+      "priceFactors": "Stories (1, 2, or 3), siding material, and heavy north-side algae.",
+      "methodType": "Low-pressure soft wash",
+      "methodSummary": "Low-pressure rinse and biodegradable soap blend safe for vinyl, painted wood, and stucco.",
+      "intro": "Blasting house siding with high pressure forces water behind panels, blows out window seals, and scars vinyl or painted trim. Soft washing uses garden-hose pressure paired with a dedicated cleaning mix to neutralize algae, mildew, and spider webs at the root, then rinses clean from the ground.",
+      "whatWeClean": [
+        "Vinyl and aluminum lap siding",
+        "Fiber cement (Hardie) and painted wood",
+        "Brick, stone, and stucco exteriors",
+        "Soffits, fascia, gutters, and porch ceilings"
+      ],
+      "howWeDoIt": "We pre-wet surrounding plants, apply a soft-wash solution at low pressure from the bottom up, let it dwell to break down organic growth, and rinse top-down with clean water. [PLACEHOLDER: owner confirms methods and any eco-friendly detergent claims].",
+      "commonProblems": [
+        "Green algae buildup on shaded north and east walls",
+        "Chalky oxidation streaks and artillery fungus specks",
+        "Cobwebs, wasp nests, and dirt under soffit overhangs",
+        "Black streaks along exterior gutter faces"
+      ],
+      "faqs": [
+        {
+          "q": "Are my flower beds and shrubs safe during a house wash?",
+          "a": "Yes. We pre-soak landscaping with fresh water, apply controlled soft-wash mixes, and rinse plants again afterward. [PLACEHOLDER: owner confirms plant protection steps]."
+        },
+        {
+          "q": "Do you need to climb ladders to wash a two-story home?",
+          "a": "Most two-story siding and soffits are reached safely from the ground with low-pressure applicator tips."
+        },
+        {
+          "q": "Should I close my windows before you arrive?",
+          "a": "Yes, please latch all windows and doors tightly and clear fragile porch items if possible."
+        }
+      ]
+    },
+    {
+      "slug": "deck-and-patio-cleaning",
+      "name": "Decks & Patios",
+      "pageTitle": "Deck and Patio Cleaning",
+      "category": "deck",
+      "chipLabel": "Deck or patio",
+      "tagline": "Bring wood and pavers back to life.",
+      "startingPrice": "$[PLACEHOLDER]",
+      "priceFactors": "Square footage, wood vs. composite vs. stone, and railing complexity.",
+      "methodType": "Matched low-to-medium wash",
+      "methodSummary": "Gentle wood-safe wash for timber and composite; controlled rinse for flagstone and pavers.",
+      "intro": "Decks and patios stay damp under trees and patio rugs, growing slippery black mildew that ruins outdoor space and splinters bare wood when hit with too much pressure. We adjust pressure and nozzle fan angle to match cedar, pressure-treated pine, composite boards, or natural stone pavers.",
+      "whatWeClean": [
+        "Pressure-treated pine and cedar decks",
+        "Composite and PVC decking boards",
+        "Brick and interlocking paver patios",
+        "Pool decks, steps, and Pergola beams"
+      ],
+      "howWeDoIt": "Wood receives a low-pressure wood-safe wash along the grain to lift gray fibers without gouging; pavers and stone are washed carefully so joint sand stays intact. [PLACEHOLDER: owner confirms wood brightening or re-sanding policy].",
+      "commonProblems": [
+        "Slippery moss and algae on shaded stairs and landings",
+        "Weathered silver-gray wood surface ready for stain",
+        "Leaf stains and mildew spots on composite boards",
+        "Weed and dirt buildup between patio pavers"
+      ],
+      "faqs": [
+        {
+          "q": "Will pressure washing splinter my wood deck?",
+          "a": "High pressure up close will fur or splinter soft wood. We keep pressure low and fan nozzles wide, letting the wash do the lifting."
+        },
+        {
+          "q": "How soon can we stain after deck cleaning?",
+          "a": "Wood usually needs 48 to 72 dry hours for moisture levels to drop before staining or sealing. [PLACEHOLDER: owner guidance]."
+        },
+        {
+          "q": "Can you wash composite decking like Trex?",
+          "a": "Yes. Composite boards must be soft-washed at low pressure so the protective cap is never scarred."
+        }
+      ]
+    },
+    {
+      "slug": "fence-cleaning",
+      "name": "Fence Cleaning",
+      "pageTitle": "Fence Cleaning",
+      "category": "fence",
+      "chipLabel": "Fence",
+      "tagline": "Gray, mossy fence restored without splintering.",
+      "startingPrice": "$[PLACEHOLDER]",
+      "priceFactors": "Linear feet, one or both sides, and wood vs. vinyl material.",
+      "methodType": "Soft wash or low-pressure wood rinse",
+      "methodSummary": "Low-pressure treatment for vinyl privacy panels and grain-safe rinsing for wood pickets.",
+      "intro": "Wood privacy fences turn weathered gray and sprout green moss near sprinkler heads, while white vinyl fences collect mower grass stains and dark mildew along the rails. Replacing fencing costs thousands; a controlled wash restores the original clean color on wood, vinyl, or composite sections without scarring pickets.",
+      "whatWeClean": [
+        "Cedar and pine wood privacy fences",
+        "White and tan vinyl fencing",
+        "Split-rail and picket perimeter fencing",
+        "Gate hardware areas and bottom kickboards"
+      ],
+      "howWeDoIt": "Vinyl panels are soft-washed from a safe distance and rinsed clean. Wood fences get an even, low-pressure pass following the vertical grain to remove algae and gray oxidation. [PLACEHOLDER: owner confirms methods].",
+      "commonProblems": [
+        "Green algae and lichen along shady fence lines",
+        "Sprinkler rust and mud splash along bottom boards",
+        "Weathered gray wood grain",
+        "Black mildew streaks on vinyl caps and posts"
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean both sides of a shared fence?",
+          "a": "We can quote one side (your yard) or both sides if neighbor access is arranged ahead of time."
+        },
+        {
+          "q": "Will cleaning remove sprinkler orange rust stains?",
+          "a": "Well-water rust on vinyl often requires a dedicated rust-removal rinse; let us know in your quote notes. [PLACEHOLDER: owner confirms]."
+        },
+        {
+          "q": "Is cleaning safe around dogs and backyard grass?",
+          "a": "We thoroughly pre-water and post-rinse turf and keep gates secured while working. [PLACEHOLDER: pet safety steps]."
+        }
+      ]
+    },
+    {
+      "slug": "roof-soft-washing",
+      "name": "Roof Soft Washing",
+      "pageTitle": "Roof Soft Washing",
+      "category": "roof",
+      "chipLabel": "Roof",
+      "tagline": "Low-pressure treatment for black streaks and moss.",
+      "startingPrice": "$[PLACEHOLDER]",
+      "priceFactors": "Roof pitch, square footage, shingle vs. metal, and heavy moss.",
+      "methodType": "Dedicated soft wash (no high pressure)",
+      "methodSummary": "Manufacturer-aligned low-pressure treatment that kills algae and moss without stripping granules.",
+      "intro": "Those dark streaks running down asphalt shingles are usually Gloeocapsa magma—a hardy algae feeding on limestone filler in the shingles. Never allow high pressure on a roof; it strips protective granules and voids warranties. Our soft wash gently treats the roof surface so algae dies at the root and moss releases safely.",
+      "whatWeClean": [
+        "Asphalt architectural and 3-tab shingles",
+        "Standing-seam and ribbed metal roofs",
+        "Tile and slate roof slopes",
+        "Skylight frames and dormer flashing"
+      ],
+      "howWeDoIt": "We protect downspouts and landscaping first, apply a low-pressure roof treatment evenly across stained slopes, and let the treatment neutralize growth. Thick moss turns white and sheds naturally with rain so shingles aren't scrubbed raw. [PLACEHOLDER: owner confirms process].",
+      "commonProblems": [
+        "Black vertical streaks on north-facing roof slopes",
+        "Thick green moss lifting shingle tabs",
+        "Lichen spots clinging to weathered shingles",
+        "Pollen and tree sap buildup on metal roofs"
+      ],
+      "faqs": [
+        {
+          "q": "Do all black streaks disappear the same day?",
+          "a": "Dark algae streaks typically clear quickly during treatment, while thick moss roots release gradually over following rains without damaging shingles. [PLACEHOLDER: owner confirms]."
+        },
+        {
+          "q": "Will high pressure ever touch my shingles?",
+          "a": "Never. We only use low-pressure soft washing on roofs."
+        },
+        {
+          "q": "What happens to the runoff in my gutters?",
+          "a": "We bag or divert downspouts as needed and thoroughly water surrounding garden beds before and after. [PLACEHOLDER: owner confirms]."
+        }
+      ]
+    },
+    {
+      "slug": "commercial-pressure-washing",
+      "name": "Commercial Cleaning",
+      "pageTitle": "Commercial Pressure Washing",
+      "category": "commercial",
+      "chipLabel": "Commercial property",
+      "tagline": "Storefronts, sidewalks, parking areas, dumpster pads.",
+      "startingPrice": "$[PLACEHOLDER]",
+      "priceFactors": "Total square footage, grease/gum severity, and off-hours scheduling.",
+      "methodType": "Hot/cold surface cleaning & soft wash",
+      "methodSummary": "High-flow concrete cleaning for heavy foot traffic and low-pressure washing for signage and facades.",
+      "intro": "Gum spots, grease tracks, and dark concrete around entrances turn customers away before they step inside. We help retail storefronts, HOAs, restaurants, and property managers keep walkways, loading docks, and building facades spotless on schedules that stay out of your customers' way.",
+      "whatWeClean": [
+        "Retail storefronts, awnings, and entry sidewalks",
+        "Drive-thru lanes, dumpster pads, and loading bays",
+        "HOA common walkways, clubhouses, and signage",
+        "Multi-unit building siding and breezeways"
+      ],
+      "howWeDoIt": "We pre-treat grease and organic buildup, clean high-traffic walkways with commercial rotary surface cleaners, and coordinate off-peak or early-morning hours. [PLACEHOLDER: owner confirms hot-water / reclamation / scheduling details].",
+      "commonProblems": [
+        "Black chewing gum and spilled drink rings at entrances",
+        "Grease and odor buildup around dumpster pads",
+        "Slippery algae on shaded HOA sidewalks",
+        "Cobwebs and exhaust grime on storefront fascias"
+      ],
+      "faqs": [
+        {
+          "q": "Can you work before we open or after hours?",
+          "a": "Yes, commercial work can be scheduled around business traffic. [PLACEHOLDER: commercial hours policy]."
+        },
+        {
+          "q": "Do you offer recurring maintenance plans for HOAs or storefronts?",
+          "a": "Yes, quarterly, semi-annual, and annual cleanings can be quoted together. [PLACEHOLDER: maintenance options]."
+        },
+        {
+          "q": "Can you provide a certificate of insurance (COI) for property managers?",
+          "a": "[PLACEHOLDER: verified insurance and COI statement]."
+        }
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "slug": "town-one",
+      "name": "[PLACEHOLDER: Town 1]",
+      "state": "[PLACEHOLDER: ST]",
+      "summary": "Shaded residential lots, tree canopy mildew, and concrete driveway cleaning.",
+      "localCopy": "Mature trees across [PLACEHOLDER: Town 1] keep driveways, north-facing vinyl siding, and backyard decks damp well into the afternoon. That steady shade feeds green algae on concrete and dark streaks along gutter lines. Homeowners here most often call us to restore slick walkways, wash two-story siding from the ground without ladders against trim, and clear winter leaf stains off patios before spring gatherings. [PLACEHOLDER: owner supplies specific local details for Town 1 — do not invent landmarks].",
+      "topServices": ["driveway-and-concrete-cleaning", "house-washing", "deck-and-patio-cleaning"],
+      "localFaq": {
+        "q": "How do you handle heavy shade algae in [PLACEHOLDER: Town 1]?",
+        "a": "We pair a targeted pre-treatment with soft washing on siding and full rotary cleaning on shaded concrete so algae roots are neutralized, not just blasted off the surface. [PLACEHOLDER: owner confirms]."
+      },
+      "zipCodes": []
+    },
+    {
+      "slug": "town-two",
+      "name": "[PLACEHOLDER: Town 2]",
+      "state": "[PLACEHOLDER: ST]",
+      "summary": "Spring pollen removal, vinyl siding soft washing, and fence restoration.",
+      "localCopy": "Open stretches and seasonal winds in [PLACEHOLDER: Town 2] coat white vinyl siding, window trim, and perimeter privacy fences with fine yellow pollen and road dust every spring. Left alone, pollen traps moisture and turns into stubborn mildew along soffits and bottom fence boards. We use low-pressure soft washing to rinse away pollen film cleanly without forcing water behind siding seams or scarring vinyl fences. [PLACEHOLDER: owner supplies specific local details for Town 2 — do not invent landmarks].",
+      "topServices": ["house-washing", "fence-cleaning", "roof-soft-washing"],
+      "localFaq": {
+        "q": "When is the best time to book house washing in [PLACEHOLDER: Town 2]?",
+        "a": "Late spring after heavy pollen drops, or early fall before cold weather sets in, keeps siding clean longest. [PLACEHOLDER: seasonal availability]."
+      },
+      "zipCodes": []
+    },
+    {
+      "slug": "town-three",
+      "name": "[PLACEHOLDER: Town 3]",
+      "state": "[PLACEHOLDER: ST]",
+      "summary": "Concrete salt/grime removal, paver patios, and local commercial storefronts.",
+      "localCopy": "High-traffic driveways and commercial sidewalks in [PLACEHOLDER: Town 3] pick up winter de-icing residue, tire marks, and dark grime that settle deep into concrete pores. Meanwhile, older brick walkways and backyard stone patios collect moss in the joints. Our calibrated surface cleaners lift built-up grime evenly across residential aprons and business entrances alike while keeping brick and paver joints intact. [PLACEHOLDER: owner supplies specific local details for Town 3 — do not invent landmarks].",
+      "topServices": ["driveway-and-concrete-cleaning", "commercial-pressure-washing", "deck-and-patio-cleaning"],
+      "localFaq": {
+        "q": "Do you clean commercial storefronts and HOA walkways in [PLACEHOLDER: Town 3]?",
+        "a": "Yes. We quote both residential properties and local commercial storefronts or HOA common areas in [PLACEHOLDER: Town 3]. [PLACEHOLDER: owner confirms]."
+      },
+      "zipCodes": []
+    }
+  ],
+  "gallery": {
+    "heroPair": {
+      "id": "hero-driveway",
+      "surface": "Driveway & Concrete",
+      "category": "driveway",
+      "town": "[PLACEHOLDER: Town]",
+      "note": "Best hero before/after driveway, deck or house wash (4:3).",
+      "beforeImage": "/images/pressure-washing/driveway-hero-before.webp",
+      "afterImage": "/images/pressure-washing/driveway-hero-after.webp"
+    },
+    "items": [
+      {
+        "id": "job-01",
+        "surface": "Driveway & Concrete",
+        "category": "driveway",
+        "town": "[PLACEHOLDER: Town 1]",
+        "note": "Two-car concrete driveway cleared of algae, tire marks, and oil stains.",
+        "beforeImage": "/images/pressure-washing/driveway-before.webp",
+        "afterImage": "/images/pressure-washing/driveway-after.webp"
+      },
+      {
+        "id": "job-02",
+        "surface": "House Washing",
+        "category": "house",
+        "town": "[PLACEHOLDER: Town 2]",
+        "note": "Shaded exterior siding walls and trim cleared of green algae and mildew.",
+        "beforeImage": "/images/pressure-washing/exterior-walls-before.webp",
+        "afterImage": "/images/pressure-washing/exterior-walls-after.webp"
+      },
+      {
+        "id": "job-03",
+        "surface": "Decks & Patios",
+        "category": "deck",
+        "town": "[PLACEHOLDER: Town 1]",
+        "note": "Weathered wood deck steps and boards restored to natural cedar tone.",
+        "beforeImage": "/images/pressure-washing/deck-before.webp",
+        "afterImage": "/images/pressure-washing/deck-after.webp"
+      },
+      {
+        "id": "job-04",
+        "surface": "Fence Cleaning",
+        "category": "fence",
+        "town": "[PLACEHOLDER: Town 2]",
+        "note": "Privacy fence panels cleared of gray weathering and green algae.",
+        "beforeImage": "/images/fence-before.webp",
+        "afterImage": "/images/fence-after.webp"
+      },
+      {
+        "id": "job-05",
+        "surface": "Roof Soft Washing",
+        "category": "roof",
+        "town": "[PLACEHOLDER: Town 3]",
+        "note": "Low-pressure black streak and moss treatment on shingles.",
+        "beforeImage": "/images/roof-before.webp",
+        "afterImage": "/images/roof-after.webp"
+      },
+      {
+        "id": "job-06",
+        "surface": "Commercial Cleaning",
+        "category": "commercial",
+        "town": "[PLACEHOLDER: Town 3]",
+        "note": "Retail storefront entry sidewalk and concrete curb.",
+        "beforeImage": "/images/pressure-washing/commercial-concrete-before.webp",
+        "afterImage": "/images/pressure-washing/commercial-concrete-after.webp"
+      },
+      {
+        "id": "job-07",
+        "surface": "Walkways & Concrete",
+        "category": "driveway",
+        "town": "[PLACEHOLDER: Town 3]",
+        "note": "Front concrete walkway, driveway apron, and garage approach.",
+        "beforeImage": "/images/pressure-washing/walkway-before.webp",
+        "afterImage": "/images/pressure-washing/walkway-after.webp"
+      },
+      {
+        "id": "job-08",
+        "surface": "House Washing",
+        "category": "house",
+        "town": "[PLACEHOLDER: Town 1]",
+        "note": "Two-story exterior walls, fascia, and porch trim.",
+        "beforeImage": "/images/pressure-washing/exterior-walls-before.webp",
+        "afterImage": "/images/pressure-washing/exterior-walls-after.webp"
+      },
+      {
+        "id": "job-09",
+        "surface": "Stone Patios",
+        "category": "deck",
+        "town": "[PLACEHOLDER: Town 3]",
+        "note": "Flagstone patio cleared of moss-packed joints and surface grime.",
+        "beforeImage": "/images/pressure-washing/patio-before.webp",
+        "afterImage": "/images/pressure-washing/patio-after.webp"
+      },
+      {
+        "id": "job-10",
+        "surface": "Fence Cleaning",
+        "category": "fence",
+        "town": "[PLACEHOLDER: Town 1]",
+        "note": "Wood fence line cleared of moss along bottom boards.",
+        "beforeImage": "/images/fence-before.webp",
+        "afterImage": "/images/fence-after.webp"
+      },
+      {
+        "id": "job-11",
+        "surface": "Roof Soft Washing",
+        "category": "roof",
+        "town": "[PLACEHOLDER: Town 2]",
+        "note": "Moss and lichen removal on north roof slope.",
+        "beforeImage": "/images/roof-before.webp",
+        "afterImage": "/images/roof-after.webp"
+      },
+      {
+        "id": "job-12",
+        "surface": "Commercial Concrete",
+        "category": "commercial",
+        "town": "[PLACEHOLDER: Town 2]",
+        "note": "High-traffic concrete walkway and curb grease removal.",
+        "beforeImage": "/images/pressure-washing/commercial-concrete-before.webp",
+        "afterImage": "/images/pressure-washing/commercial-concrete-after.webp"
+      }
+    ]
+  },
+  "reviews": [],
+  "faqs": [
+    {
+      "q": "Will pressure washing damage my siding or roof?",
+      "a": "It can if the pressure is too high for the surface. We match the method to the material: high pressure for hard surfaces like concrete, soft wash for siding and roofs. [PLACEHOLDER: owner confirms methods]."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "Price depends on size, condition and access. See our starting prices above, then request a quote for an exact number. [PLACEHOLDER: pricing policy]."
+    },
+    {
+      "q": "How fast will I hear back?",
+      "a": "[PLACEHOLDER: response time]."
+    },
+    {
+      "q": "Do I need to be home?",
+      "a": "[PLACEHOLDER: policy, e.g. access and water hookup requirements]."
+    },
+    {
+      "q": "Which areas do you serve?",
+      "a": "[PLACEHOLDER: list of towns]. Not listed? Ask us."
+    },
+    {
+      "q": "Are you insured?",
+      "a": "[PLACEHOLDER: verified insurance statement]."
+    }
+  ],
+  "blogPosts": [
+    {
+      "slug": "pressure-washing-vs-soft-washing",
+      "title": "Pressure washing vs soft washing: which is right for your house?",
+      "publishedAt": "[PLACEHOLDER: Date]",
+      "summary": "Why high pressure belongs on concrete—and why siding, trim, and roofs need low-pressure soft washing instead.",
+      "relatedServiceSlug": "house-washing",
+      "sections": [
+        {
+          "heading": "What high pressure is actually built for",
+          "body": "[PLACEHOLDER: Outline draft — explain PSI vs. GPM, why rotary surface cleaners lift embedded grime from concrete, brick, and stone without striping, and why delicate surfaces split or scar under high PSI.]"
+        },
+        {
+          "heading": "How soft washing cleans siding and roofs safely",
+          "body": "[PLACEHOLDER: Outline draft — explain low-pressure application paired with cleaning solution that neutralizes algae and mildew spores rather than blasting paint or shingle granules.]"
+        },
+        {
+          "heading": "Quick surface guide for homeowners",
+          "body": "[PLACEHOLDER: Outline draft — concrete driveways (pressure), vinyl/Hardie siding (soft wash), wood decks (low pressure), asphalt shingle roofs (soft wash only).]"
+        }
+      ]
+    },
+    {
+      "slug": "how-often-clean-driveway",
+      "title": "How often should you clean your driveway?",
+      "publishedAt": "[PLACEHOLDER: Date]",
+      "summary": "How shade, tree cover, and winter salt determine when concrete needs a reset before grime turns slippery.",
+      "relatedServiceSlug": "driveway-and-concrete-cleaning",
+      "sections": [
+        {
+          "heading": "The typical schedule in our climate",
+          "body": "[PLACEHOLDER: Outline draft — most driveways benefit from cleaning every 12 to 24 months depending on shade and tree overhang.]"
+        },
+        {
+          "heading": "Three signs your concrete shouldn't wait",
+          "body": "[PLACEHOLDER: Outline draft — green/black algae turning slick when wet, dark leaf tannin rings, and rust or oil spots setting into porous concrete.]"
+        },
+        {
+          "heading": "What keeps concrete cleaner between washes",
+          "body": "[PLACEHOLDER: Outline draft — sweeping wet leaves early, trimming low branches, and checking downspout discharge paths.]"
+        }
+      ]
+    },
+    {
+      "slug": "how-much-does-pressure-washing-cost",
+      "title": "How much does pressure washing cost in [PLACEHOLDER: City]?",
+      "publishedAt": "[PLACEHOLDER: Date]",
+      "summary": "The real factors that move a quote up or down—square footage, buildup, stories, and surface access.",
+      "relatedServiceSlug": "driveway-and-concrete-cleaning",
+      "sections": [
+        {
+          "heading": "Typical starting ranges by surface",
+          "body": "[PLACEHOLDER: Outline draft — reference starting prices from site.json for driveways, house washing, decks, fences, and roofs once confirmed by the owner.]"
+        },
+        {
+          "heading": "What changes your final quote",
+          "body": "[PLACEHOLDER: Outline draft — total square footage, 1-story vs 2-story height, heavy moss or oil stains, water spigot access, and bundling multiple surfaces.]"
+        },
+        {
+          "heading": "How to get an exact number fast",
+          "body": "[PLACEHOLDER: Outline draft — send your address/ZIP, surface type, and optional photos via the quote form for a fast written answer.]"
+        }
+      ]
+    }
+  ]
+}

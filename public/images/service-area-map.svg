@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Service area coverage map">
+  <rect width="800" height="450" fill="#EDF2F8" />
+  <path d="M0 110 Q220 90 420 140 T800 120" fill="none" stroke="#CBD5E1" stroke-width="14" />
+  <path d="M90 0 Q130 220 190 450" fill="none" stroke="#CBD5E1" stroke-width="10" />
+  <path d="M580 0 Q540 210 610 450" fill="none" stroke="#CBD5E1" stroke-width="10" />
+  <path d="M0 320 Q360 280 800 350" fill="none" stroke="#CBD5E1" stroke-width="12" />
+  <path d="M220 60 L540 390" fill="none" stroke="#94A3B8" stroke-width="3" stroke-dasharray="8 6" />
+
+  <!-- Coverage radius -->
+  <circle cx="400" cy="225" r="155" fill="#1456C8" fill-opacity="0.10" stroke="#1456C8" stroke-width="2.5" stroke-dasharray="8 6" />
+  <circle cx="400" cy="225" r="78" fill="#1456C8" fill-opacity="0.10" />
+
+  <!-- Clean Line diagonal accent -->
+  <polygon points="0,432 800,398 800,450 0,450" fill="#0B1F3A" />
+  <polygon points="0,428 800,394 800,400 0,434" fill="#FFC72C" />
+
+  <!-- Hub marker -->
+  <circle cx="400" cy="225" r="16" fill="#0B1F3A" stroke="#FFC72C" stroke-width="4" />
+  <circle cx="400" cy="225" r="5" fill="#FFC72C" />
+
+  <!-- Town markers -->
+  <g fill="#0B1F3A">
+    <circle cx="290" cy="155" r="8" stroke="#FFFFFF" stroke-width="2.5" />
+    <circle cx="515" cy="175" r="8" stroke="#FFFFFF" stroke-width="2.5" />
+    <circle cx="345" cy="310" r="8" stroke="#FFFFFF" stroke-width="2.5" />
+  </g>
+
+  <g font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="13" fill="#0B1F3A">
+    <rect x="316" y="182" width="168" height="26" rx="4" fill="#0B1F3A" />
+    <text x="400" y="199" text-anchor="middle" fill="#FFFFFF">PRIMARY SERVICE HUB</text>
+
+    <rect x="235" y="122" width="110" height="22" rx="4" fill="#FFFFFF" stroke="#D5DCE6" />
+    <text x="290" y="137" text-anchor="middle">Town 1</text>
+
+    <rect x="460" y="142" width="110" height="22" rx="4" fill="#FFFFFF" stroke="#D5DCE6" />
+    <text x="515" y="157" text-anchor="middle">Town 2</text>
+
+    <rect x="290" y="324" width="110" height="22" rx="4" fill="#FFFFFF" stroke="#D5DCE6" />
+    <text x="345" y="339" text-anchor="middle">Town 3</text>
+  </g>
+
+  <text x="24" y="428" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="12" fill="#FFC72C">
+    LOCAL ROUTE COVERAGE
+  </text>
+</svg>

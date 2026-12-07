@@ -1,0 +1,225 @@
+# ROLE AND GOAL
+You are a senior front-end engineer and conversion designer. Build a production-ready, mobile-first website for First Class Pressure Washing & Services LLC, a pressure washing and exterior cleaning company serving [PLACEHOLDER: city, state and surrounding areas]. Primary goal: generate quote requests. Success = quote form submissions and tap-to-call/text actions from mobile visitors who arrive from Google and Facebook.
+Stack: tool-agnostic. React + Tailwind, Astro, or plain semantic HTML/CSS/JS are all acceptable. No heavy frameworks required. Output must be static-host friendly (fast, cacheable).
+Follow every section below literally. Wherever [PLACEHOLDER: ...] appears, render a clearly marked, easily editable slot (a single content/config file) and never invent content. Components marked CONDITIONAL must collapse completely (no empty box) when their data is missing.
+
+# 1. BUSINESS FACTS
+## Verified
+- Name: First Class Pressure Washing & Services LLC
+- Offer: pressure washing and exterior cleaning services
+- Social: Facebook (URL placeholder below)
+## Unverified (render as placeholders in a single config file, e.g. /content/site.json)
+- [PLACEHOLDER: phone number, tap-to-call format]
+- [PLACEHOLDER: SMS number if texting is offered]
+- [PLACEHOLDER: email for lead notifications]
+- [PLACEHOLDER: city/state and list of served towns]
+- [PLACEHOLDER: public street address, or "service-area business, no public address"]
+- [PLACEHOLDER: business hours]
+- [PLACEHOLDER: insured / licensed / bonded status and licence number if required in the state]
+- [PLACEHOLDER: years in business, owner first name and photo]
+- [PLACEHOLDER: Google rating, review count and date, shown only if verified]
+- [PLACEHOLDER: Facebook URL, Instagram URL, Google Business Profile URL, YouTube/Nextdoor/TikTok URLs if they exist]
+- [PLACEHOLDER: quote response time promise, e.g. "same business day"]
+- [PLACEHOLDER: "free estimates" confirmation]
+- [PLACEHOLDER: satisfaction guarantee wording, only if the owner offers one]
+- [PLACEHOLDER: "starting at" prices per service]
+## Audience and intent
+- Segments: homeowners ready to hire; homeowners researching surface safety and price; commercial clients (storefronts, HOAs, property managers); Facebook visitors who arrive by recommendation.
+- Intent: mostly local, high-intent, mobile ("pressure washing near me", "driveway cleaning [city]"). Many visitors compare 2-3 companies in separate tabs, so speed to the quote form matters.
+
+# 2. POSITIONING AND CONCEPT
+- Positioning: the exterior-cleaning crew that shows you the proof before you call: real before/after results, honest price ranges and a fast answer.
+- Design concept: a premium "first class" brand built from black and navy surfaces with a bright yellow action color, because the owner's brand colors are blue, black and yellow and most competitors default to pale blue and white.
+- Signature element, "The Clean Line": a diagonal wipe edge (CSS clip-path) separating a grimy, desaturated, slightly textured side from a clean, full-color side. Use it in (a) the hero before/after slider, (b) section dividers as a thin yellow diagonal streak, (c) the quote card, styled like a first-class ticket with a perforated edge and tiny labels such as "Surface:", "Area:", "Reply by:". Implement with CSS/SVG only. No heavy assets.
+- Voice: confident, plain, local, a little proud. Short sentences. Reading level grade 7. Banned words: "welcome", "passionate", "trusted partner", "quality you can trust", "excellence", "solutions", "state-of-the-art".
+
+# 3. DESIGN SYSTEM (implement as CSS variables / tokens)
+## Colors (with contrast pairs)
+--bg: #F7F9FC   --surface: #FFFFFF   --ink: #0E1116   --navy: #0B1F3A
+--text: #0E1116   --text-muted: #4A5565
+--primary: #1456C8 (blue for links, secondary buttons, icons)   --primary-contrast: #FFFFFF
+--accent: #FFC72C (yellow, reserved for primary CTAs and key highlights only)   --accent-contrast: #0E1116
+--border: #D5DCE6   --success: #1B7F4B   --danger: #B3261E
+Dark sections use --navy or --ink backgrounds with white text and the yellow accent.
+Contrast checks: text #0E1116 on bg #F7F9FC ≈ 17:1; muted #4A5565 on #FFFFFF ≈ 7.5:1; white on primary #1456C8 ≈ 6.5:1; #0E1116 on accent #FFC72C ≈ 12:1; accent #FFC72C on navy #0B1F3A ≈ 10.6:1; white on navy ≈ 16:1. Rule: never place yellow text or yellow icons on light backgrounds (fails contrast). Yellow is a fill with dark text, or text/icons on navy/ink only.
+Proportions: about 60% neutral (bg/surface), 30% navy/ink/blue, 10% yellow.
+## Typography
+Display: Barlow Condensed (600 and 700, uppercase allowed for short labels and h1 only) / Text: Source Sans 3 (400, 600, 700). Google Fonts, self-host if possible, font-display: swap, preload the main weights, Latin subset.
+Scale: h1 clamp(2.5rem, 1.6rem + 4.5vw, 4.5rem), h2 clamp(1.875rem, 1.2rem + 2.6vw, 3rem), h3 clamp(1.25rem, 1rem + 1vw, 1.625rem), body 17px (18px at ≥1024px), line-height 1.55 body / 1.05 headings, letter-spacing -0.01em on h1/h2.
+## Spacing (8pt): 4, 8, 16, 24, 32, 48, 64, 96, 128. Section padding 64px mobile / 112px desktop. Max content width 1200px; reading width 68ch.
+## Radii: 8px default (cards, inputs), 999px for pills and chips, 0 on the "ticket" perforated edge. Shadows: sm 0 1px 2px rgba(14,17,22,.08); md 0 8px 24px rgba(14,17,22,.10). Prefer 1px borders on dense UI.
+## Motion: 150-250ms UI, 400-600ms section reveals, easing cubic-bezier(.2,.8,.2,1). Animate transform and opacity only. One-time "hint" nudge of the before/after handle on first view. Honor prefers-reduced-motion (no nudge, no reveals).
+## Imagery
+Owner-supplied photography only. Define slots and keep the shot list in the README:
+- Hero pair: 4:3 before/after of the best driveway, deck or house wash.
+- Gallery pairs (minimum 12, ideally 18): 4:3, grouped by surface (driveway, house, deck/patio, fence, roof, commercial).
+- Owner/crew photo: 4:5 portrait, natural light. [PLACEHOLDER]
+- Truck/equipment photo: 16:9. [PLACEHOLDER]
+- Shot list for the owner: same spot, same angle, same distance and same light for before and after; landscape orientation; shoot dry-to-dry when possible; include a recognizable detail (house number removed or blurred, no license plates, no faces without consent).
+Formats: AVIF/WebP with JPEG fallback, srcset and sizes, explicit width/height, hero fetchpriority="high", lazy-load below the fold. Budgets: hero ≤150KB, others ≤80KB. Alt text pattern: "[Surface] before and after pressure washing in [town]". Logo as SVG. Until owner photos exist, use neutral CSS-texture placeholders labeled "Add your photo", never stock photos of people or other companies' work.
+Icons: one consistent line icon set (e.g. Lucide). No emoji as icons.
+
+# 4. SITE MAP AND PAGE SPECS
+Pages and URLs:
+/ (Home), /services/ (hub), /services/driveway-and-concrete-cleaning/, /services/house-washing/, /services/deck-and-patio-cleaning/, /services/fence-cleaning/, /services/roof-soft-washing/, /services/commercial-pressure-washing/, /gallery/, /reviews/, /service-areas/ (hub) plus /service-areas/[town]/ pages (one per town the owner lists, minimum 3, each with unique local content), /about/, /faq/, /quote/ (full quote page), /thank-you/, /blog/ (3 starter posts), /privacy/, /terms/, /404.
+Service list is a proposed default. Render it from the config file so the owner can add, remove or rename services. [PLACEHOLDER: confirm services offered].
+Primary nav (max 5): Services, Gallery, Reviews, Areas, About. Header CTA button: "Get my free quote" (yellow). Phone number as a tap-to-call text link next to it on desktop; on mobile a phone icon button.
+
+## Global components
+- Header: logo (SVG, [PLACEHOLDER: logo]; until supplied use a text wordmark in Barlow Condensed with a small yellow diagonal slash), nav, CTA. Sticky, 64px tall, shrinks slightly on scroll.
+- Sticky mobile CTA bar (≤768px): three buttons: Call (outline, white on navy), Get quote (yellow, widest, center), Text (outline). 56px tall, safe-area padding, hides while any form field is focused or the keyboard is open, never overlaps the footer content (add bottom padding to page).
+- Trust strip (reusable): CONDITIONAL items shown only if verified: Google rating + count; "Fully insured" (if verified); "Free estimates" (if confirmed); "Serving [region]"; "[X] years in business" (if verified).
+- Footer (navy): logo, NAP (phone, service area, hours), nav links, service links, area links, social icons row (Facebook, Instagram, Google, others if provided, each opening in a new tab with rel="noopener"), policy links, licence/registration line [PLACEHOLDER], small "Review us on Google" link [PLACEHOLDER: Google review link].
+- Social band (above footer on Home and Gallery): headline "See new jobs as we finish them", a Facebook button (primary) and other social buttons, plus 3 static tiles using recent gallery images. Link out only; do not embed the Facebook feed widget (performance and privacy).
+
+## Page: Home (section order)
+1. Hero (navy background)
+   Purpose: show the result and start the quote in the first screen.
+   H1: "Dirt in. First class out."
+   Subhead: "Pressure washing and soft washing for homes and businesses in [PLACEHOLDER: city/region]. Tell us what needs cleaning and get your quote [PLACEHOLDER: response time, e.g. 'the same business day']."
+   Primary CTA: "Get my free quote" (yellow) → scrolls to the quote card on desktop, opens /quote/ on mobile. Secondary CTA: "Call [PLACEHOLDER: phone]" (outline, tap-to-call).
+   Trust strip directly under the buttons (CONDITIONAL items as above).
+   Visual: the hero before/after slider (The Clean Line) showing the best job. On desktop, the ticket-styled quote card sits at right (see Quote card below) and the slider at left. On mobile, buttons first, slider second, quote card omitted (the sticky bar and button lead to the form).
+   Mobile requirement: at 375×667 the H1, subhead and both CTAs are fully visible without scrolling, with the top of the slider visible below.
+   Objection answered: #4 (results look real), #5 (response speed).
+2. Services grid ("What we wash")
+   Purpose: show the services list, link to each service page.
+   Layout: 6 cards (2 columns on mobile, 3 on desktop), each with a real photo slot (small before/after thumbnail), service name, one surface-specific line, a "from $[PLACEHOLDER]" price cue, and link "See [service]". Do not use three identical icon cards. Cards differ: the first card (driveways) is large (spans 2 columns on desktop).
+   Example copy: Driveways and concrete: "Oil spots, tire marks, green algae. Gone." House washing: "Soft wash for siding, so the paint stays on." Decks and patios: "Bring wood and pavers back to life." Fences: "Gray, mossy fence to clean in an afternoon." (Use only if the owner confirms the duration; otherwise remove "in an afternoon".) Roof soft washing: "Low-pressure treatment for black streaks and moss." Commercial: "Storefronts, sidewalks, parking areas, dumpster pads."
+   CTA: "Get my free quote" after the grid.
+3. Before/after gallery preview ("Real jobs. Real surfaces.")
+   Purpose: proof. Layout: filter chips by surface + 6 slider cards (see Gallery component). CTA: "See all [N] jobs" → /gallery/. Trust element: each card captions the surface and town (neighborhood or town only, never a street address).
+4. How we wash ("Pressure when it helps. Soft wash when it matters.")
+   Purpose: answer "will it damage my surface?" Layout: two-column comparison: High-pressure (concrete, brick, hard surfaces) vs Soft wash (siding, roofs, painted or delicate surfaces), with a one-line explanation each and a small "What we use on your surface" table (Surface → Method). Copy must be general and accurate; [PLACEHOLDER: owner confirms methods and any eco-friendly detergent claims].
+   Objection answered: #1.
+5. Price guide ("What it usually costs")
+   Purpose: reduce uncertainty. Layout: table of Service → "Starting at $[PLACEHOLDER]" → "What changes the price" (size, condition, access). Note below: "Final price comes from your quote. No surprise fees." (only if the owner confirms the policy; otherwise: "Every job is priced after we see the details.")
+   CTA: "Get my exact price".
+   Objection answered: #2.
+6. Reviews ("What neighbors say")
+   Purpose: social proof. Layout: 3 review cards (no auto-advance carousel), each with first name and last initial, platform, date, link to source, star rating, and the review text exactly as written. Header shows rating and count (CONDITIONAL). Button: "Read all reviews" → /reviews/. Button: "Leave a review" → [PLACEHOLDER: Google review URL]. If no verified reviews exist yet, collapse the section and show a short "Be our next review" row inside the final CTA.
+   Trust element: verified source links. Never invent reviews.
+7. Credentials and promise strip (dark)
+   Purpose: answer "are they legitimate?" Layout: 3-4 facts, each CONDITIONAL on verification: insured (with coverage detail placeholder), licensed where required [PLACEHOLDER], years in business, satisfaction promise [PLACEHOLDER wording]. Include a "Download proof of insurance" link only if the owner provides the file.
+   Objection answered: #3.
+8. How it works ("Three steps")
+   1) "Tell us what needs cleaning" (form takes under a minute; photos help). 2) "Get your quote [PLACEHOLDER: timeframe]". 3) "We show up and wash" [PLACEHOLDER: scheduling window]. Include a note: "You don't need to be home for most exterior jobs" only if the owner confirms.
+   Purpose: remove friction and explain what happens after the form.
+9. Meet the owner / crew
+   Purpose: local trust. Layout: owner photo slot + 3 concrete facts [PLACEHOLDER: first name, year started, where they live, one real detail]. If missing, collapse into a short "About" teaser linking to /about/.
+10. Service areas
+   Purpose: answer "do you serve me?" Layout: list of towns as links to area pages + a static map image (click-to-load embed optional) + text: "Not on the list? Ask. We may still be able to help." [PLACEHOLDER: confirm].
+   Objection answered: #5.
+11. FAQ (6 items, see FAQ copy in section 5) with FAQPage schema (visible text must match).
+12. Final CTA band (navy with yellow diagonal): H2 "Ready for a first-class clean?" Primary: "Get my free quote". Secondary: "Call [PLACEHOLDER: phone]". Small line: "[PLACEHOLDER: response time promise]".
+13. Social band, then footer.
+
+## Page: Service page template (repeat for each service)
+- Breadcrumb, H1 "[Service] in [PLACEHOLDER: city/region]" (example: "Driveway and Concrete Cleaning in [City]").
+- Intro (60-90 words, specific to the surface, written fresh for each page, never duplicated).
+- Before/after slider(s) filtered to this surface.
+- "What we clean" list, "How we do it" (method for this surface), "What affects the price" with "starting at" cue, "Common problems" list (e.g. algae, rust, oil, mildew) written specifically for the service.
+- 2-3 reviews for this service if available (CONDITIONAL), FAQ (3 items specific to the service), inline quote form (short), related services links, service-area links.
+- Schema: Service JSON-LD with provider, areaServed.
+
+## Page: Gallery (/gallery/)
+- H1 "Before and after". Filter chips by surface (All, Driveways, House, Decks and patios, Fences, Roofs, Commercial). Grid of slider cards (3 columns desktop, 1 column mobile) with lightbox. Each card: surface, town, optional job note. Lazy-load. A CTA after every 6 cards ("Want this result? Get my free quote"). Include a short note: "Photos are from real jobs, shared with permission." (only if true).
+
+## Page: Reviews (/reviews/)
+- Rating summary (CONDITIONAL), list of real reviews with platform, date, source link; "Leave a review" button; embed link to the Google reviews page (link only).
+
+## Page: Service area pages (/service-areas/[town]/)
+- Unique content per page: 120-200 words about cleaning issues common to that town (e.g. local climate effects like algae in humid shade, pollen, road salt, hard-water stains) [PLACEHOLDER: owner supplies local details; do not invent landmarks], services most requested there [PLACEHOLDER], 2-3 recent local jobs (photos with permission), reviews from that area (if any), local FAQ item, quote form. No duplicated paragraphs across towns with only the name swapped.
+
+## Page: Quote (/quote/)
+- H1 "Get your free quote" (only if free estimates confirmed; otherwise "Request your quote"). Left: the form (section 5). Right (desktop) or below (mobile): "What happens next" 3 steps, phone and text buttons, trust strip, and 2 reviews.
+## Page: Thank you (/thank-you/)
+- H1 "Got it, [first name]." Body: "We'll [PLACEHOLDER: reply method and timing]. If it's urgent, call [PLACEHOLDER: phone]." Then: "Meanwhile: see recent jobs" (3 slider cards), Facebook follow button, and a text-us-photos prompt ("Photos help us quote faster: text them to [PLACEHOLDER: SMS number]"). Fire the quote_submit conversion event here and on inline submit.
+## Page: About, FAQ, Blog, Privacy, Terms, 404
+- About: owner story with concrete facts [PLACEHOLDER], equipment, safety and water-use approach [PLACEHOLDER], insurance info, photo grid, CTA.
+- FAQ: all items from section 5 plus any the owner adds.
+- Blog: three starter posts with outline-only drafts and clear [PLACEHOLDER] bodies the owner or writer completes: "Pressure washing vs soft washing: which is right for your house?", "How often should you clean your driveway?", "How much does pressure washing cost in [City]?". Article schema.
+- Privacy/Terms: standard templates with [PLACEHOLDER: legal review] note.
+- 404: friendly message, search-free, links to Home, Services, Quote.
+
+# 5. COMPONENTS AND INTERACTIONS
+## Before/after slider (core component)
+- Two stacked images with a draggable divider. Divider is a diagonal clip-path edge ("The Clean Line") with a yellow handle (48px circle with left/right chevrons). "Before" label bottom-left (grimy tint), "After" label bottom-right.
+- Input methods: pointer drag, touch drag (do not block vertical page scroll: only capture horizontal gestures), keyboard (a visually hidden range input with arrow keys, 5% steps, Home/End), and click-to-jump.
+- Accessibility: role="group", aria-label "Before and after: [surface], [town]"; the range input is labeled "Reveal after photo"; each image has alt text; captions are real text, not baked into images.
+- Performance: both images lazy-loaded except the hero pair; fixed aspect-ratio box to prevent layout shift; no external slider library (≤3KB JS target for the component).
+- Fallback without JS: show the two images stacked with "Before" and "After" labels.
+## Quote form (used in hero card, /quote/, service pages, area pages)
+- Required fields (4): (1) Name; (2) Mobile phone (type="tel", inputmode="tel", autocomplete="tel"); (3) What needs washing (multi-select chips: Driveway, House, Deck or patio, Fence, Roof, Commercial property, Something else); (4) ZIP code (inputmode="numeric", autocomplete="postal-code").
+- Optional: "Residential or commercial" segmented toggle (default Residential); email; "Anything we should know?" textarea (collapsed under a "Add details or photos" disclosure); photo upload (up to 5 images, client-side compression, optional).
+- Labels above inputs (never placeholder-only). Inline validation on blur with plain-language errors ("Enter a 10-digit mobile number", "Enter a 5-digit ZIP code"). Error text associated by aria-describedby; focus moves to the first invalid field on submit.
+- Submit button label: "Get my free quote" (yellow, 56px). Under the button, microcopy: "No spam. We only use your details to send your quote." Consent line for texting (unchecked by default): "Text me about my quote" (include only if SMS is used).
+- Ticket styling in the hero: perforated left edge, tiny uppercase labels, subtle yellow top bar.
+- Destination: [PLACEHOLDER: email address and/or webhook URL, plus optional CRM]. Use a form backend of the builder's choice. Include a hidden honeypot field and a simple rate limit; no CAPTCHA unless spam appears.
+- Success: redirect to /thank-you/ (also pass form_id and source page for tracking). On network error: keep entered data and show "Something went wrong. Call us at [PLACEHOLDER: phone] or try again."
+- Out-of-area handling: if the ZIP is not in the configured service list [PLACEHOLDER: ZIP list], still accept the form but show "We'll check if we can reach you" on the thank-you page. Never block submission.
+## Reviews: real, sourced reviews only; slot format {first name + last initial, platform, date, rating, text, source link, optional job photo}. No auto-advance carousel; on mobile use a horizontal scroll-snap row with visible peek and arrows.
+## Gallery: grid + accessible lightbox (focus trap, Esc to close, arrows to navigate, return focus on close).
+## FAQ: native details/summary. Items (copy; owner confirms placeholders):
+1. "Will pressure washing damage my siding or roof?" → "It can if the pressure is too high for the surface. We match the method to the material: high pressure for hard surfaces like concrete, soft wash for siding and roofs. [PLACEHOLDER: owner confirms methods]."
+2. "How much does it cost?" → "Price depends on size, condition and access. See our starting prices above, then request a quote for an exact number. [PLACEHOLDER: pricing policy]."
+3. "How fast will I hear back?" → "[PLACEHOLDER: response time]."
+4. "Do I need to be home?" → "[PLACEHOLDER: policy, e.g. access and water hookup requirements]."
+5. "Which areas do you serve?" → "[PLACEHOLDER: list of towns]. Not listed? Ask us."
+6. "Are you insured?" → "[PLACEHOLDER: verified insurance statement]."
+## Map: static image or click-to-load embed with a "View our service area" link. No heavy iframe on load. Service-area business: do not display a street address unless the owner confirms one.
+## Social links: header (icon on desktop only), footer (all), social band, thank-you page. Facebook is the first icon and the primary social button.
+## Cookie/consent: show a minimal, non-blocking consent banner only if analytics or ad pixels are used and the visitor's region requires it. It must not cover the sticky CTA bar.
+
+# 6. RESPONSIVE, ACCESSIBILITY, PERFORMANCE
+- Breakpoints: 375 / 768 / 1024 / 1280; design mobile first.
+- Primary CTA visible without scrolling at 375×667.
+- Touch targets ≥48px with ≥8px spacing; visible focus ring (2px, offset 2px, ≥3:1); skip link; semantic landmarks; exactly one h1 per page; alt text; labels; reduced motion; no zoom lock; target WCAG 2.2 AA.
+- Performance budget: LCP ≤2.5s, INP ≤200ms, CLS ≤0.1; Lighthouse mobile ≥90 performance, ≥95 accessibility, ≥95 SEO, ≥95 best practices; JS ≤150KB gz on Home; CSS ≤50KB gz; hero image ≤150KB; lazy-load below the fold; explicit image dimensions; self-host or preconnect fonts; ≤2 third-party scripts above the fold (analytics deferred).
+
+# 7. SEO
+- Titles (≤60 chars) and meta descriptions (≤155 chars), with [CITY] from config:
+  - Home: title "Pressure Washing in [City] | First Class Pressure Washing"; description "Driveway, house, deck and roof cleaning in [City]. See real before-and-after jobs and get your free quote online."
+  - Services hub: "Pressure Washing Services in [City] | First Class".
+  - Each service page: "[Service] in [City] | First Class Pressure Washing".
+  - Each area page: "Pressure Washing in [Town] | First Class Pressure Washing".
+  - Gallery: "Before and After Pressure Washing Photos | First Class".
+  - Quote: "Free Pressure Washing Quote in [City] | First Class".
+- One H1 per page containing the service and place naturally. Canonical tag on every page, Open Graph and Twitter tags (OG image: a before/after composite from the gallery).
+- Schema (JSON-LD): LocalBusiness subtype HomeAndConstructionBusiness (name, url, logo, image, telephone, areaServed as a list of towns, sameAs with all social URLs, openingHoursSpecification if hours exist, priceRange only if verified, address only if a public address is confirmed). Service schema on each service page (provider, areaServed, serviceType). FAQPage schema only where the FAQ text is visible on the same page. BreadcrumbList on inner pages. Article on blog posts. Do NOT add aggregateRating unless real, verified and visibly displayed (note: Google generally does not show star snippets for LocalBusiness self-reviews, so treat visible on-page reviews as the proof instead).
+- NAP consistency: use the exact same business name, phone and service area wording in header, footer, contact, schema and the Google Business Profile.
+- Internal linking: Home → services and areas; each service page → related services, 2-3 area pages, quote; each area page → services and quote; blog posts → relevant service pages.
+- Technical: sitemap.xml, robots.txt, clean URLs with trailing slash, 404 page, image alt text, descriptive file names (e.g. driveway-before-after-[town].webp), no duplicate title tags, lazy-loading, no noindex on live pages.
+- README must include a Google Business Profile checklist for the owner: primary category "Pressure washing service", service areas, services with prices, weekly photo uploads, link to the website quote page, review-request process (text the Google review link after each job; aim for 5+ new reviews per month).
+
+# 8. TRACKING (GA4/GTM-ready dataLayer events, fire on click or submit, never on load)
+- call_click (every tel: link), text_click (sms: links), quote_start (first interaction with any quote form), quote_submit (on thank-you page load and successful submit, with form_id), gallery_open (lightbox open), slider_interact (first drag per slider), social_click (with network), review_click (Google review link), scroll_depth 50/90.
+- Parameters on every event: page_path, cta_location (hero / sticky / header / footer / section / form), device, service (if known).
+- Mark quote_submit and call_click as conversions in the analytics config notes.
+- Analytics script deferred; consent respected where required.
+
+# 9. DO NOT
+- No stock-template layouts, no lorem ipsum, no filler copy, no "Welcome to" hero lines.
+- No fake reviews, awards, stats, counters, team members, warranties, insurance claims, countdown timers or scarcity claims. Every unverified claim is a visible [PLACEHOLDER].
+- No pop-ups on load, no exit-intent modals, no auto-advancing carousels, no content hidden inside sliders (the before/after slider is a proof component, not a text container).
+- No stock photos of people or other companies' work; use image slots.
+- No chat widget that covers the sticky bar; no autoplay audio or video.
+- No more than 2 font families; no animation on layout properties.
+- No more than 4 required fields in any lead form; no pre-checked consent boxes.
+- Do not add unlisted pages, features or third-party scripts.
+- Do not embed the Facebook feed widget; link out instead.
+
+# 10. ACCEPTANCE CRITERIA
+- [ ] All copy matches this spec; every [PLACEHOLDER] is visibly editable from one config/content file and listed in the README
+- [ ] Primary CTA above the fold at 375×667; sticky mobile bar works and hides while typing
+- [ ] Each objection (surface damage, cost, legitimacy, proof of results, service area/response speed) is answered by its named section
+- [ ] Before/after slider works with mouse, touch and keyboard, and degrades without JS
+- [ ] Quote form: 4 required fields, inline validation, honeypot, success redirect to /thank-you/, no data loss on error
+- [ ] Contrast pairs pass AA; yellow never used as text on light backgrounds; keyboard navigation works end to end
+- [ ] Lighthouse mobile scores and Core Web Vitals targets met
+- [ ] Schema validates in the Rich Results Test; NAP consistent everywhere; no unverified aggregateRating
+- [ ] Each service and area page has unique, non-duplicated copy and its own title and meta description
+- [ ] Tracking events fire with correct parameters and only on interaction
+- [ ] Social links present (header, footer, social band, thank-you) and open safely
+- [ ] No console errors; no layout shift; site works with non-essential scripts blocked
+- [ ] Deliverables: source code, README with placeholder list and Google Business Profile checklist, owner photo shot list, content-editing guide (how to add a service, area, review and gallery pair)
